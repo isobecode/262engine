@@ -57,6 +57,16 @@ header {
   padding-bottom: 2rem;
 }
 
+header {
+  display: flex;
+  align-items: center;   /* vertically centres the text next to the image */
+  gap: 1rem;             /* space between image and text */
+}
+
+.header-img {
+  margin-bottom: 0;      /* removes the gap that was under the image */
+}
+
 .tagline {
   color: var(--muted);
   font-style: italic;
