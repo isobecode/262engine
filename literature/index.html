@@ -3,28 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Literature</title>
+  <title>Books</title>
   <link rel="stylesheet" href="../style.css">
   <style>
-    /* older section: smaller, tighter, a bit faded */
-    tbody.older td {
-      font-size: 0.85em;
-      padding-top: 0.15em;
-      padding-bottom: 0.15em;
-      opacity: 0.75;
-    }
-    tbody.older td:first-child {
-      padding-right: 3em;
-    }
-    tbody.older th {
-      text-align: left;
-      font-weight: normal;
+    /* "Earlier" label */
+    .older-label {
       font-size: 0.75em;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       opacity: 0.6;
-      padding-top: 2em;
-      padding-bottom: 0.4em;
+      margin-top: 2.5em;
+      margin-bottom: 0.4em;
+    }
+
+    /* older table: smaller, tighter, faded, wide title column */
+    table.older {
+      width: 100%;
+    }
+    table.older td {
+      font-size: 0.85em;
+      padding-top: 0.15em;
+      padding-bottom: 0.15em;
+      opacity: 0.75;
+      vertical-align: top;
+    }
+    table.older td:first-child {
+      width: 70%;            /* widen or narrow the title column here */
+      padding-right: 2em;
     }
   </style>
 </head>
@@ -38,6 +43,7 @@
 
     <br>
 
+    <!-- new entries go here, with dates -->
     <table>
       <thead>
         <tr>
@@ -46,8 +52,6 @@
           <th>Read</th>
         </tr>
       </thead>
-
-      <!-- new entries go here, with dates -->
       <tbody>
         <tr>
           <td>The Box Man (1973)</td>
@@ -55,59 +59,49 @@
           <td>Jun 2026</td>
         </tr>
       </tbody>
+    </table>
 
-      <!-- older reading, no dates -->
-      <tbody class="older">
+    <!-- older reading, no dates -->
+    <p class="older-label">Earlier</p>
+    <table class="older">
+      <tbody>
         <tr>
-          <th colspan="3">Earlier</th>
-        </tr>
-        <tr>
-          <td>Hamlet, Macbeth</td>
+          <td>Hamlet</td>
           <td>William Shakespeare</td>
-          <td></td>
         </tr>
         <tr>
           <td>解忧杂货店、放学后、白夜行、流星之绊、嫌疑人X的献身、时生、分身、秘密、同级生</td>
           <td>东野圭吾</td>
-          <td></td>
         </tr>
         <tr>
           <td>The God of Small Things</td>
           <td>Arundhati Roy</td>
-          <td></td>
         </tr>
         <tr>
           <td>The Duchess of Malfi</td>
           <td>John Webster</td>
-          <td></td>
         </tr>
         <tr>
           <td>A Doll's House</td>
           <td>Henrik Ibsen</td>
-          <td></td>
         </tr>
         <tr>
           <td>A Streetcar Named Desire</td>
           <td>Tennessee Williams</td>
-          <td></td>
         </tr>
         <tr>
           <td>故乡</td>
           <td>鲁迅</td>
-          <td></td>
         </tr>
         <tr>
           <td>北京女子图鉴</td>
           <td>王欣</td>
-          <td></td>
         </tr>
         <tr>
-          <td>The Remains of the Day, Never Let Me Go</td>
+          <td>The Remains of the Day</td>
           <td>Kazuo Ishiguro</td>
-          <td></td>
         </tr>
       </tbody>
-
     </table>
 
   </article>
