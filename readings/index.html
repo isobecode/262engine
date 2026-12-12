@@ -68,6 +68,32 @@
       width: 70%;
       padding-right: 2em;
     }
+
+    /* expandable rows inside the earlier table: no border/padding,
+       and the +/− sits after the title so titles stay lined up */
+    table.older details {
+      border-bottom: none;
+      padding: 0;
+    }
+    table.older summary {
+      display: inline;
+    }
+    table.older summary .title::before {
+      content: none;
+    }
+    table.older summary .title::after {
+      content: " +";
+      opacity: 0.5;
+    }
+    table.older details[open] summary .title::after {
+      content: " −";
+    }
+    table.older .entry {
+      padding: 4px 0 6px 0;
+    }
+    table.older .entry p {
+      margin: 0;
+    }
   </style>
 </head>
 <body>
@@ -126,16 +152,6 @@
 
     <details>
       <summary>
-        <span class="title">The Alignment Problem [Part 1]</span>
-        <span class="date">Nov 7, 2026</span>
-      </summary>
-      <div class="entry">
-        <p>Gender is useless and there are no useful gender embeddings</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>
         <span class="title">The machines are fine. I'm worried about us.</span>
         <span class="date">Nov 6, 2026</span>
       </summary>
@@ -158,15 +174,26 @@
     </details>
 
     <!-- older reading, no dates -->
-    <p class="older-label">Books</p>
+    <p class="older-label">Earlier</p>
     <table class="older">
       <tbody>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">The Alignment Problem (Part 1 only)</span></summary>
+              <div class="entry">
+                <p>Gender is useless and there are no useful gender embeddings</p>
+              </div>
+            </details>
+          </td>
+          <td>Brian Christian</td>
+        </tr>
         <tr>
           <td>Ontology and the Lexicon: A Natural Language Processing Perspective</td>
           <td>Chu-Ren Huang, Aldo Gangemi</td>
         </tr>
         <tr>
-          <td>America in the Gilded Age (Third Edition)</td>
+          <td>America in the Gilded Age</td>
           <td>Sean Dennis Cashman</td>
         </tr>
       </tbody>
