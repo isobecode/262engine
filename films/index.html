@@ -16,10 +16,15 @@
       margin-top: 2.5em;
       margin-bottom: 0.4em;
     }
-    .older-list {
+    table.older {
+      width: 100%;
+    }
+    table.older td {
       font-size: 0.85em;
+      padding-top: 0.15em;
+      padding-bottom: 0.15em;
       opacity: 0.75;
-      margin-top: 0;
+      vertical-align: top;
     }
   </style>
 </head>
@@ -101,7 +106,10 @@
 
     <!-- older films, no director or watch date. Add to the list with a comma. -->
     <p class="older-label">Earlier</p>
-    <p class="older-list">
+    <table class="older">
+      <tbody>
+        <tr>
+          <td>
       Obsession (2026),
       Shallow Hal (2001),
       The Big Short (2015),
@@ -140,7 +148,10 @@
       Lights Out (2016),
       CJ7 (2008),
       半夜不要照镜子 (2012)
-    </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
   </article>
 
