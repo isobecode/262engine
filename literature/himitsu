@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Title — Review</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a href="books.html" class="back">← Books</a>
+
+  <article>
+    <h1>Book Title</h1>
+    <p class="meta">Author Name · Written Month Year</p>
+
+    <br>
+
+    <!-- paste your review here; one <p> per paragraph -->
+    <p>
+      First paragraph of your review.
+    </p>
+
+    <p>
+      Second paragraph of your review.
+    </p>
+
+  </article>
+
+</body>
+</html>
