@@ -186,3 +186,24 @@ tbody td:last-child   { color: var(--muted); text-align: right; }
   ul li { flex-direction: column; gap: 0.1rem; }
   .date { font-size: 0.75rem; }
 }
+
+/* style.css */
+
+.see-list {
+  font-size: 0.85rem;
+  color: #14b8a6;
+  text-decoration: none;
+}
+
+.see-list:hover {
+  color: #0f766e;
+  text-decoration: underline;
+}
+
+section h2 {
+  margin-bottom: 0.25rem;
+}
+
+section .note {
+  margin: 0 0 0.25rem;
+}
