@@ -5,13 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Books</title>
   <link rel="stylesheet" href="../style.css">
+  <style>
+    /* older section: smaller, tighter, a bit faded */
+    tbody.older td {
+      font-size: 0.85em;
+      padding-top: 0.15em;
+      padding-bottom: 0.15em;
+      opacity: 0.75;
+    }
+    tbody.older th {
+      text-align: left;
+      font-weight: normal;
+      font-size: 0.75em;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.6;
+      padding-top: 2em;
+      padding-bottom: 0.4em;
+    }
+  </style>
 </head>
 <body>
 
   <a href="../index.html" class="back">← Home</a>
 
   <article>
-    <h1>Books</h1>
+    <h1>Literature</h1>
     <p class="meta">In reverse chronological order</p>
 
     <br>
@@ -24,64 +43,73 @@
           <th>Read</th>
         </tr>
       </thead>
-      <tbody>
 
+      <!-- new entries go here, with dates -->
+      <tbody>
         <tr>
           <td>The Box Man (1973)</td>
           <td>Kobo Abe</td>
           <td>Jun 2026</td>
         </tr>
+      </tbody>
+
+      <!-- older reading, no dates -->
+      <tbody class="older">
+        <tr>
+          <th colspan="3">Earlier</th>
+        </tr>
         <tr>
           <td>Hamlet</td>
           <td>William Shakespeare</td>
-          <td>Dec 2020</td>
+          <td></td>
         </tr>
         <tr>
           <td>解忧杂货店</td>
           <td>东野圭吾</td>
-          <td>Aug 2020</td>
+          <td></td>
         </tr>
         <tr>
           <td>The God of Small Things</td>
           <td>Arundhati Roy</td>
-          <td>Jul 2020</td>
+          <td></td>
         </tr>
         <tr>
           <td>The Duchess of Malfi</td>
           <td>John Webster</td>
-          <td>Jun 2020</td>
+          <td></td>
         </tr>
         <tr>
           <td>A Doll's House</td>
           <td>Henrik Ibsen</td>
-          <td>Jan 2020</td>
+          <td></td>
         </tr>
         <tr>
           <td>A Streetcar Named Desire</td>
           <td>Tennessee Williams</td>
-          <td>Dec 2019</td>
+          <td></td>
         </tr>
         <tr>
           <td>故乡</td>
           <td>鲁迅</td>
-          <td>Nov 2019</td>
+          <td></td>
         </tr>
-        <td>白夜行</td>
+        <tr>
+          <td>白夜行</td>
           <td>东野圭吾</td>
-          <td>Jun 2019</td>
+          <td></td>
         </tr>
         <tr>
           <td>北京女子图鉴</td>
           <td>王欣</td>
-          <td>2018</td>
+          <td></td>
         </tr>
         <tr>
           <td>The Remains of the Day</td>
           <td>Kazuo Ishiguro</td>
-          <td>2018</td>
+          <td></td>
         </tr>
-
       </tbody>
+
     </table>
 
   </article>
