@@ -225,10 +225,6 @@ a {
   color: #06b6d4;          /* normal link colour */
 }
 
-a:visited {
-  color: #6b4a6b;          /* links you've already clicked (optional) */
-}
-
 a:hover {
   color: #0f766e;          /* while the mouse is over it (optional) */
 }
