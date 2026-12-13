@@ -159,6 +159,11 @@ article h3 {
 .back:hover { color: var(--accent); text-decoration: none; }
 
 /* ── Films table ── */
+
+table.older, table.older tr, table.older td {
+  border: none;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
