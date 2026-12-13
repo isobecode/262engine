@@ -222,7 +222,7 @@ section .note {
 }
 
 a {
-  color: #8b3a3a;          /* normal link colour */
+  color: #06b6d4;          /* normal link colour */
 }
 
 a:visited {
@@ -230,5 +230,5 @@ a:visited {
 }
 
 a:hover {
-  color: #c0504d;          /* while the mouse is over it (optional) */
+  color: #0f766e;          /* while the mouse is over it (optional) */
 }
