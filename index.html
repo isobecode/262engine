@@ -29,6 +29,35 @@
       color: #0f766e;
       text-decoration: underline;
     }
+    .site-header {
+      display: flex;
+      align-items: flex-start;   /* top of the text lines up with top of the image */
+      gap: 24px;                 /* space between image and text */
+    }
+    .site-header .header-img {
+      flex-shrink: 0;            /* keeps the image at 230px */
+      margin-bottom: 0;
+    }
+    .header-text h1 {
+      margin-top: 0;
+    }
+    .interests h2 {
+      font-size: 1rem;           /* optional: smaller than the main section headings */
+      margin-bottom: 4px;
+    }
+    .interests p {
+      margin-top: 0;
+    }
+
+/* optional: on narrow screens, put the text under the image */
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+  }
+}
+
+
+    
   </style>
 </head>
   
