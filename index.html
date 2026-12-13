@@ -62,6 +62,21 @@
       margin-top: 0;
       font-size: 0.85rem;   /* try 0.75rem for smaller still */
     }
+    section h2,
+    section h2::before,
+    section h2::after,
+    section ul,
+    section ul::before,
+    section li,
+    section li:first-child {
+      border: none !important;
+      box-shadow: none !important;
+      background-image: none !important;
+    }
+    section h2::after,
+    section h2::before {
+      content: none !important;
+    }
     
 
 /* optional: on narrow screens, put the text under the image */
