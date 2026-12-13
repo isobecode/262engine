@@ -220,3 +220,15 @@ section h2 {
 section .note {
   margin: 0 0 0.25rem;
 }
+
+a {
+  color: #8b3a3a;          /* normal link colour */
+}
+
+a:visited {
+  color: #6b4a6b;          /* links you've already clicked (optional) */
+}
+
+a:hover {
+  color: #c0504d;          /* while the mouse is over it (optional) */
+}
