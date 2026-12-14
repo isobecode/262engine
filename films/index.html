@@ -18,7 +18,7 @@
       margin-top: 2.5em;
       margin-bottom: 0.4em;
     }
-    
+
     table.older {
       width: 100%;
     }
@@ -32,6 +32,15 @@
       text-align: justify;
     }
     table.older, table.older td { border: none; }
+
+    /* Main film list: compact, same as the reading log entries */
+    table.films td {
+      font-size: 0.85em;
+      padding-top: 0.15em;
+      padding-bottom: 0.15em;
+      vertical-align: top;
+      border: none;
+    }
   </style>
 </head>
 <body>
@@ -40,11 +49,11 @@
 
   <article>
     <h1>Films</h1>
-    <p class="meta">In reverse chronological order.</p>
+    <p class="meta">Not a big film watcher</p>
 
     <br>
 
-    <table>
+    <table class="films">
       <thead>
         <tr>
           <th>Title</th>
