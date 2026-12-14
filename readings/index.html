@@ -6,29 +6,23 @@
   <title>Reading Log</title>
   <link rel="stylesheet" href="../style.css">
 
-  <!-- Only styles the log rows and expandable sections. Fonts and colours come from style.css -->
+  <!-- Only styles the expandable sections. Fonts and colours come from style.css -->
   <style>
-    /* Reading log and Books share one compact list style */
-    .log {
+    /* Reading log and Books share one compact table style */
+    table.older {
       width: 100%;
-      font-size: 0.85em;
     }
-
-    /* Each row: title on the left (70%), date/author on the right.
-       Used both for plain rows (.row) and for the clickable line of an expandable entry (summary). */
-    .log .row,
-    .log summary {
-      display: flex;
-      align-items: flex-start;
+    table.older td {
+      font-size: 0.85em;
       padding-top: 0.15em;
       padding-bottom: 0.15em;
+      vertical-align: top;
     }
-    .log .title {
-      flex: 0 0 70%;
-      box-sizing: border-box;
+    table.older td:first-child {
+      width: 70%;
       padding-right: 2em;
     }
-    .log .date {
+    table.older td:last-child {
       white-space: nowrap;
     }
 
@@ -36,6 +30,7 @@
     summary {
       cursor: pointer;
       list-style: none;
+      display: inline;
       font-weight: normal;
     }
     summary::-webkit-details-marker { display: none; }
@@ -45,7 +40,7 @@
     }
     details[open] summary .title::after { content: " −"; }
 
-    /* Expanded text: indented, and spans the full width (both columns) */
+    /* Expanded text: indented */
     .entry {
       padding: 4px 0 6px 1.2em;
     }
@@ -83,90 +78,130 @@
     <br>
 
     <!--
-      Add an entry for each thing you read: copy one <details> block and fill it in.
-      - The title goes in <span class="title">, the date in <span class="date"> (both inside <summary>)
+      Add an entry for each thing you read: copy one <tr> block and fill it in.
+      - The title goes in <span class="title">, the date in the second <td>
       - The link goes in href="..." (if there's no link, delete the whole <p class="source"> line
         or just leave the type, like: <p class="source">Book</p>)
-      - For an entry with no notes, use a plain row instead:
-        <div class="row"><span class="title">Title</span><span class="date">Date</span></div>
     -->
 
-    <div class="log">
-      <details>
-        <summary><span class="title">Good Enough For a Tuesday Night</span><span class="date">Nov 23, 2026</span></summary>
-        <div class="entry">
-          <p class="source"><a href="https://www.newyorker.com/culture/the-weekend-essay/good-enough-for-a-tuesday-night">link</a></p>
-          <p>The author writes like me if I were 40-something, divorced twice, and somehow never developed emotional percipience. A dumb ILI wasting time with LSEs. By the way, the LSE in the memoir is most likely Thomas Philippon of NYU Stern School of Business.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary><span class="title">The Human Soul is LLM-like</span><span class="date">Nov 9, 2026</span></summary>
-        <div class="entry">
-          <p class="source"><a href="https://www.lesswrong.com/posts/eZE2dpjgWknfipr8p/the-human-soul-is-llm-like">link</a></p>
-          <p>Cute lil post meant to be taken as irony</p>
-        </div>
-      </details>
-
-      <details>
-        <summary><span class="title">If You Can Be Bad, You Can Also Be Good</span><span class="date">Nov 9, 2026</span></summary>
-        <div class="entry">
-          <p class="source"><a href="https://www.astralcodexten.com/p/if-you-can-be-bad-you-can-also-be">link</a></p>
-          <p>Scott Alexander of LessWrong fights back against Redditors who criticize his so-called rationality by saying "nobody is perfect". He explains another high school concept (RAVEN source analysis) through his experiences.</p>
-          <p>Interestingly, I found out from the comment section that Eliezer Yudkowsky (founder of MIRI) is a cryonicist. I think things like this really bode ill for the characteristics of these people's larger goals. Jensen Huang also, with his infidelity and romantic hubris.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary><span class="title">Against SURA</span><span class="date">Nov 8, 2026</span></summary>
-        <div class="entry">
-          <p class="source"><a href="https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura#III_B__I_dunno__mass_politics_is_also_looking_kind_of_annular">link</a></p>
-          <p>On Ryan Greenblatt's (Redwood) <a href="https://www.greaterwrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk">Plans A, B, C, and D for misalignment risk</a>. Bro spent half a day describing prisoner's dilemma. The percentages he uses to back up his points seem so arbitrary. He also uses male pronouns as default for AI roles. This was a good line though:</p>
-          <p><em>"Convergent evolution is trying to carcinize us into yet another political-movement-shaped crab."</em></p>
-          <p>Julian Bradshaw in the comments makes an interesting point about compute verification needing more funding/awareness relative to its role in technical governance:</p>
-          <img src="verification.png" alt="verification" width="600">
-        </div>
-      </details>
-
-      <details>
-        <summary><span class="title">The machines are fine. I'm worried about us.</span><span class="date">Nov 6, 2026</span></summary>
-        <div class="entry">
-          <p class="source"><a href="https://ergosphere.blog/posts/the-machines-are-fine/">link</a></p>
-          <p>Who is writing this shit I'm screaming. I actually went to the author's About and they're a postdoc at Berkeley. Mhmm make your Terence Tao points ma but heed your own advice and stop learning your writing skills from ChatGPT, because the clankers will be coming for AIVE (Artificial Intelligence Vernacular English) soon. </p>
-        </div>
-      </details>
-
-      <details>
-        <summary><span class="title">How to Use Epistemic Tribal Theory: TPOT on Twitter</span><span class="date">Nov 6, 2026</span></summary>
-        <div class="entry">
-          <p class="source"><a href="https://substack.com/home/post/p-150474692">link</a></p>
-          <p>The Substack post that everyone recommends when you ask about TPOT. Reads just like another postrat-adjacent bro who naively thinks history is rational and cyclical, all things in life can be understood through some "metamodernist" framework (which is just "It's so over... we are so back! It's so over...") and that one can optimise on epistemology. Post-irony is so millennial. This faux-nonchalant manner of "outsider" analysis hinges too much of its superiority on understanding several corners of the internet, and it's childish. Moreover, the author seems to arrogantly believe that the <em>his</em> map is the entire internet.</p>
-          <p>"The human condition" my ass. Too many people with no actual anchor to their beliefs/way of life think they're quirked up in the way of Robert Kegan's Stage-5 or "self transforming mind"; yeah you're definitely in that 1% bro. I thought that tech people are meant to have a satisfying, succinct flair to their writing, but this blog read like an AI-generated tautology. Bay Area writing capabilities... but surely, they're geniuses who can pick up any expertise, right?</p>
-        </div>
-      </details>
-    </div>
+    <table class="older">
+      <tbody>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">Good Enough For a Tuesday Night</span></summary>
+              <div class="entry">
+                <p class="source"><a href="https://www.newyorker.com/culture/the-weekend-essay/good-enough-for-a-tuesday-night">link</a></p>
+                <p>The author writes like me if I were 40-something, divorced twice, and somehow never developed emotional percipience. A dumb ILI wasting time with LSEs. By the way, the LSE in the memoir is most likely Thomas Philippon of NYU Stern School of Business.</p>
+              </div>
+            </details>
+          </td>
+          <td>Nov 23, 2026</td>
+        </tr>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">The Human Soul is LLM-like</span></summary>
+              <div class="entry">
+                <p class="source"><a href="https://www.lesswrong.com/posts/eZE2dpjgWknfipr8p/the-human-soul-is-llm-like">link</a></p>
+                <p>Cute lil post meant to be taken as irony</p>
+              </div>
+            </details>
+          </td>
+          <td>Nov 9, 2026</td>
+        </tr>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">If You Can Be Bad, You Can Also Be Good</span></summary>
+              <div class="entry">
+                <p class="source"><a href="https://www.astralcodexten.com/p/if-you-can-be-bad-you-can-also-be">link</a></p>
+                <p>Scott Alexander of LessWrong fights back against Redditors who criticize his so-called rationality by saying "nobody is perfect". He explains another high school concept (RAVEN source analysis) through his experiences.</p>
+                <p>Interestingly, I found out from the comment section that Eliezer Yudkowsky (founder of MIRI) is a cryonicist. I think things like this really bode ill for the characteristics of these people's larger goals. Jensen Huang also, with his infidelity and romantic hubris.</p>
+              </div>
+            </details>
+          </td>
+          <td>Nov 9, 2026</td>
+        </tr>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">Against SURA (Stop Unilaterally Raise Awareness)</span></summary>
+              <div class="entry">
+                <p class="source"><a href="https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura#III_B__I_dunno__mass_politics_is_also_looking_kind_of_annular">link</a></p>
+                <p>On Ryan Greenblatt's (Redwood) <a href="https://www.greaterwrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk">Plans A, B, C, and D for misalignment risk</a>. Bro spent half a day describing prisoner's dilemma. The percentages he uses to back up his points seem so arbitrary. He also uses male pronouns as default for AI roles. This was a good line though:</p>
+                <p><em>"Convergent evolution is trying to carcinize us into yet another political-movement-shaped crab."</em></p>
+                <p>Julian Bradshaw in the comments makes an interesting point about compute verification needing more funding/awareness relative to its role in technical governance:</p>
+                <img src="verification.png" alt="verification" width="600">
+              </div>
+            </details>
+          </td>
+          <td>Nov 8, 2026</td>
+        </tr>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">The machines are fine. I'm worried about us.</span></summary>
+              <div class="entry">
+                <p class="source"><a href="https://ergosphere.blog/posts/the-machines-are-fine/">link</a></p>
+                <p>Who is writing this shit I'm screaming. I actually went to the author's About and they're a postdoc at Berkeley. Mhmm make your Terence Tao points ma but heed your own advice and stop learning your writing skills from ChatGPT, because the clankers will be coming for AIVE (Artificial Intelligence Vernacular English) soon. </p>
+              </div>
+            </details>
+          </td>
+          <td>Nov 6, 2026</td>
+        </tr>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">How to Use Epistemic Tribal Theory: TPOT on Twitter</span></summary>
+              <div class="entry">
+                <p class="source"><a href="https://substack.com/home/post/p-150474692">link</a></p>
+                <p>The Substack post that everyone recommends when you ask about TPOT. Reads just like another postrat-adjacent bro who naively thinks history is rational and cyclical, all things in life can be understood through some "metamodernist" framework (which is just "It's so over... we are so back! It's so over...") and that one can optimise on epistemology. Post-irony is so millennial. This faux-nonchalant manner of "outsider" analysis hinges too much of its superiority on understanding several corners of the internet, and it's childish. Moreover, the author seems to arrogantly believe that the <em>his</em> map is the entire internet.</p>
+                <p>"The human condition" my ass. Too many people with no actual anchor to their beliefs/way of life think they're quirked up in the way of Robert Kegan's Stage-5 or "self transforming mind"; yeah you're definitely in that 1% bro. I thought that tech people are meant to have a satisfying, succinct flair to their writing, but this blog read like an AI-generated tautology. Bay Area writing capabilities... but surely, they're geniuses who can pick up any expertise, right?</p>
+              </div>
+            </details>
+          </td>
+          <td>Nov 6, 2026</td>
+        </tr>
+      </tbody>
+    </table>
 
     <!-- older reading, no dates -->
     <p class="older-label">Books</p>
-    <div class="log">
-      <details>
-        <summary><span class="title">The Alignment Problem [Part 1 only]</span><span class="date">Brian Christian</span></summary>
-        <div class="entry">
-          <p>Gender is useless and there are no useful gender embeddings.</p>
-        </div>
-      </details>
-
-      <div class="row"><span class="title">Ontology and the Lexicon: A Natural Language Processing Perspective</span><span class="date">Chu-Ren Huang, Aldo Gangemi</span></div>
-
-      <details>
-        <summary><span class="title">The Black Swan [Prologue only]</span><span class="date">Nassim Nicholas Taleb</span></summary>
-        <div class="entry">
-          <p>Genuinely one of the worst books I've ever tried reading. Cannot read any more.</p>
-        </div>
-      </details>
-
-      <div class="row"><span class="title">America in the Gilded Age (Third Edition)</span><span class="date">Sean Dennis Cashman</span></div>
-    </div>
+    <table class="older">
+      <tbody>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">The Alignment Problem [Part 1 only]</span></summary>
+              <div class="entry">
+                <p>Gender is useless and there are no useful gender embeddings.</p>
+              </div>
+            </details>
+          </td>
+          <td>Brian Christian</td>
+        </tr>
+        <tr>
+          <td>Ontology and the Lexicon: A Natural Language Processing Perspective</td>
+          <td>Chu-Ren Huang, Aldo Gangemi</td>
+        </tr>
+        <tr>
+          <td>
+            <details>
+              <summary><span class="title">The Black Swan [Prologue only]</span></summary>
+              <div class="entry">
+                <p>Genuinely one of the worst books I've ever tried reading. Cannot read any more.</p>
+              </div>
+            </details>
+          </td>
+          <td>Nassim Nicholas Taleb</td>
+        </tr>
+        <tr>
+          <td>America in the Gilded Age (Third Edition)</td>
+          <td>Sean Dennis Cashman</td>
+        </tr>
+      </tbody>
+    </table>
 
   </article>
 
