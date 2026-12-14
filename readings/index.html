@@ -8,9 +8,9 @@
 
   <!-- Only styles the expandable sections. Fonts and colours come from style.css -->
   <style>
+    /* ---- Shared look for every expandable entry (matches the Books list) ---- */
     details {
-      border-bottom: 1px solid rgba(128, 128, 128, 0.3);
-      padding: 12px 0;
+      padding: 0.15em 0;
     }
     summary {
       cursor: pointer;
@@ -18,48 +18,50 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 16px;
+      gap: 2em;
       font-weight: normal;
-      letter-spacing: -0.01em;
     }
     summary::-webkit-details-marker { display: none; }
-    summary .title::before {
-      content: "+";
-      display: inline-block;
-      width: 1.2em;
+    summary .title::after {
+      content: " +";
       opacity: 0.5;
     }
-    details[open] summary .title::before { content: "−"; }
+    details[open] summary .title::after { content: " −"; }
     summary .date {
-      font-weight: normal;
-      opacity: 0.6;
+      opacity: 0.75;
       white-space: nowrap;
-      font-size: 0.9em;
-    }
-    article > details summary .title {
-      font-size: 0.9em;
-    }
-    article > details {
-      font-size: 0.9em;
-    }
-    .entry {
-      padding: 8px 0 4px 1.2em;
-    }
-    .entry .source {
-      font-size: 0.9em;
-      opacity: 0.7;
-      margin: 0 0 8px 0;
     }
 
-    /* "Earlier" section, same as the books page */
+    /* Main (dated) section: same size as the Books rows */
+    article > details {
+      font-size: 0.85em;
+    }
+    .entry {
+      padding: 4px 0 6px 0;
+    }
+    .entry p {
+      margin: 0 0 0.5em 0;
+    }
+    .entry p:last-child {
+      margin-bottom: 0;
+    }
+    .entry .source {
+      opacity: 0.7;
+    }
+    .entry img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* "Books" label: same font as the entries */
     .older-label {
-      font-size: 0.75em;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      font-size: 0.85em;
       opacity: 0.6;
       margin-top: 2.5em;
       margin-bottom: 0.4em;
     }
+
+    /* Books table */
     table.older {
       width: 100%;
     }
@@ -74,28 +76,11 @@
       width: 70%;
       padding-right: 2em;
     }
-
-    /* expandable rows inside the earlier table: no border/padding,
-       and the +/− sits after the title so titles stay lined up */
     table.older details {
-      border-bottom: none;
       padding: 0;
     }
     table.older summary {
       display: inline;
-    }
-    table.older summary .title::before {
-      content: none;
-    }
-    table.older summary .title::after {
-      content: " +";
-      opacity: 0.5;
-    }
-    table.older details[open] summary .title::after {
-      content: " −";
-    }
-    table.older .entry {
-      padding: 4px 0 6px 0;
     }
     table.older .entry p {
       margin: 0;
