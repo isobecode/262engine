@@ -6,44 +6,55 @@
   <title>Literature</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="icon" type="image/png" href="adriana-lima.jpg">
-  <style>
-    .older-label {
-      font-family: system-ui, sans-serif;
-      font-size: 0.7rem;
-      font-weight: bold;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-top: 2.5em;
-      margin-bottom: 0.4em;
-    }
-    table.older {
-      width: 100%;
-    }
-    table.older td {
-      font-size: 0.85em;
-      padding-top: 0.15em;
-      padding-bottom: 0.15em;
-      opacity: 0.75;
-      vertical-align: top;
-    }
-    table.older td:first-child {
-      width: 70%;
-      padding-right: 2em;
-    }
-    a {
-      color: #06b6d4;          /* normal link colour */
-    a:hover {
-      color: #0f766e;
-    }
-      table.log td {
-        font-size: 0.85em;
-        padding-top: 0.15em;
-        padding-bottom: 0.15em;
-        vertical-align: top;
-        border: none;
-      }
-  </style>
+<style>
+  /* Same compact table style as the Reading Log */
+  table.log,
+  table.older {
+    width: 100%;
+  }
+  table.log td,
+  table.log th,
+  table.older td {
+    font-size: 0.85em;
+    padding-top: 0.15em;
+    padding-bottom: 0.15em;
+    vertical-align: top;
+    border: none;
+  }
+  table.log td:first-child,
+  table.older td:first-child {
+    width: 70%;
+    padding-right: 2em;
+  }
+  table.log td:last-child {
+    white-space: nowrap;   /* keeps "Dec 13, 2026" on one line */
+  }
+
+  /* Header row: small and muted, like the "Earlier" label */
+  table.log th {
+    text-align: left;
+    font-weight: normal;
+    opacity: 0.6;
+  }
+
+  .older-label {
+    font-family: system-ui, sans-serif;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 2.5em;
+    margin-bottom: 0.4em;
+  }
+
+  a {
+    color: #06b6d4;
+  }
+  a:hover {
+    color: #0f766e;
+  }
+</style>
 </head>
 <body>
 
