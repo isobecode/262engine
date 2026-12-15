@@ -220,3 +220,8 @@ section h2 {
 section .note {
   margin: 0 0 0.25rem;
 }
+
+article p {
+  font-size: 0.9rem;    /* ≈15.3px, down from 17px */
+  line-height: 1.6;
+}
