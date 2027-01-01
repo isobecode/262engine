@@ -44,8 +44,15 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
-    margin-top: 2.5em;
-    margin-bottom: 0.4em;
+    cursor: pointer;
+  }
+
+  /* Collapsible sections */
+  details {
+    margin-top: 2em;
+  }
+  details table.older {
+    margin-top: 0.4em;
   }
 
   a {
@@ -95,7 +102,8 @@
     </table>
 
     <!-- older reading, no dates -->
-    <p class="older-label">Earlier</p>
+    <details>
+    <summary class="older-label">Earlier</summary>
     <table class="older">
       <tbody>
         
@@ -130,8 +138,10 @@
         
       </tbody>
     </table>
+    </details>
 
-    <p class="older-label">High school syllabus</p>
+    <details>
+    <summary class="older-label">High school syllabus</summary>
     <table class="older">
       <tbody>
         <tr>
@@ -176,6 +186,7 @@
         </tr>
       </tbody>
     </table>
+    </details>
 
   </article>
 
